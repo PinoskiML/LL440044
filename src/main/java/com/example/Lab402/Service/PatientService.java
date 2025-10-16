@@ -11,5 +11,5 @@ public interface PatientService {
     List<Patient> getByDateRange(LocalDate start, LocalDate end);
     List<Patient> getByEmployeeDepartment(String department);
     List<Patient> getByAdmittedDoctorStatus(EmployeeStatus status);
-    //List<Patient> getByEmployeeStatusOff();
+    //List<Patient> getByEmployeeStatusOff(); //d
 }
